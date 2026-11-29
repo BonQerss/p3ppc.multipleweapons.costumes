@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ra3sUQIad6E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\airin\\source\\repos\\p3ppc.multipleweapons.costumes\\p3ppc.multipleweapons.costumes\\p3ppc.multipleweapons.costumes.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\airin\\.nuget\\packages\\crifsv2lib.definitions\\1.1.0\\crifsv2lib.definitions.1.1.0.nupkg.sha512",
+    "C:\\Users\\airin\\.nuget\\packages\\reloaded.hooks.definitions\\1.11.0\\reloaded.hooks.definitions.1.11.0.nupkg.sha512",
+    "C:\\Users\\airin\\.nuget\\packages\\reloaded.mod.interfaces\\2.4.0\\reloaded.mod.interfaces.2.4.0.nupkg.sha512",
+    "C:\\Users\\airin\\.nuget\\packages\\reloaded.sharedlib.hooks\\1.9.0\\reloaded.sharedlib.hooks.1.9.0.nupkg.sha512",
+    "C:\\Users\\airin\\.nuget\\packages\\microsoft.netcore.app.ref\\7.0.20\\microsoft.netcore.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\airin\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\7.0.20\\microsoft.windowsdesktop.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\airin\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\7.0.20\\microsoft.aspnetcore.app.ref.7.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}

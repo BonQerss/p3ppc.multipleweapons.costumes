@@ -1,0 +1,33 @@
+{
+  "ModId": "p3ppc.multipleweapons.costumes",
+  "ModName": "Multiple Weapons: Costume Support",
+  "ModAuthor": "Noradex",
+  "ModVersion": "1.0.0",
+  "ModDescription": "Lets any Makoto or Kotone costume slot show an AIO or P3F Model Port Project outfit with every Multiple Weapons animation set",
+  "ModDll": "p3ppc.multipleweapons.costumes.dll",
+  "ModIcon": "Preview.png",
+  "ModR2RManagedDll32": "",
+  "ModR2RManagedDll64": "",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "Tags": [],
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "p3ppc.multipleweapons.costumes.ReleaseMetadata.json",
+  "PluginData": {},
+  "IsUniversalMod": false,
+  "ModDependencies": [
+    "P3PPC.MultipleWeapons",
+    "p5rpc.modloader",
+    "reloaded.sharedlib.hooks",
+    "crifs.v2.hook"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "p3p.exe"
+  ],
+  "ProjectUrl": "",
+  "CreatorUrl": "",
+  "IsSeparator": false
+}

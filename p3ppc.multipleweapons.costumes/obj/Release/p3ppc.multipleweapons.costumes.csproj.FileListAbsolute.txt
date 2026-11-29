@@ -1,0 +1,67 @@
+C:\Users\airin\AppData\Local\Temp\claude\bb55411b80531d74\d86053b4-e927-4527-a632-f33d96f8da6a\scratchpad\mwc_build\p3ppc.multipleweapons.costumes\Preview.png
+C:\Users\airin\AppData\Local\Temp\claude\bb55411b80531d74\d86053b4-e927-4527-a632-f33d96f8da6a\scratchpad\mwc_build\p3ppc.multipleweapons.costumes\ModConfig.json
+C:\Users\airin\AppData\Local\Temp\claude\bb55411b80531d74\d86053b4-e927-4527-a632-f33d96f8da6a\scratchpad\mwc_build\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes.deps.json
+C:\Users\airin\AppData\Local\Temp\claude\bb55411b80531d74\d86053b4-e927-4527-a632-f33d96f8da6a\scratchpad\mwc_build\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes.dll
+C:\Users\airin\AppData\Local\Temp\claude\bb55411b80531d74\d86053b4-e927-4527-a632-f33d96f8da6a\scratchpad\mwc_build\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes.pdb
+C:\Users\airin\source\repos\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes\obj\Release\p3ppc.multipleweapons.costumes.csproj.AssemblyReference.cache
+C:\Users\airin\source\repos\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes\obj\Release\p3ppc.multipleweapons.costumes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\airin\source\repos\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes\obj\Release\p3ppc.multipleweapons.costumes.AssemblyInfoInputs.cache
+C:\Users\airin\source\repos\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes\obj\Release\p3ppc.multipleweapons.costumes.AssemblyInfo.cs
+C:\Users\airin\source\repos\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes\obj\Release\p3ppc.multipleweapons.costumes.csproj.CoreCompileInputs.cache
+C:\Users\airin\source\repos\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes\obj\Release\p3ppc.multipleweapons.costumes.sourcelink.json
+C:\Users\airin\source\repos\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes\obj\Release\p3ppc.mu.03B3BA0A.Up2Date
+C:\Users\airin\source\repos\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes\obj\Release\p3ppc.multipleweapons.costumes.dll
+C:\Users\airin\source\repos\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes\obj\Release\refint\p3ppc.multipleweapons.costumes.dll
+C:\Users\airin\source\repos\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes\obj\Release\p3ppc.multipleweapons.costumes.pdb
+C:\Users\airin\source\repos\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes\obj\Release\ref\p3ppc.multipleweapons.costumes.dll
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Preview.png
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\ModConfig.json
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes.deps.json
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes.dll
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\p3ppc.multipleweapons.costumes.pdb
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Answer\Kotone\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Answer\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Butler\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Just-A-Phase\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Nahobino\Kotone\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Nahobino\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Kotone\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Kotone\bc063_c0.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Kotone\bc063_c1.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Kotone\bc063_c2.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Kotone\bc063_c3.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Kotone\bc063_c5.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Kotone\bc063_c9.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Kotone\bc063_nx.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Makoto\bc001_c0.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Makoto\bc001_c1.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Makoto\bc001_c2.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Makoto\bc001_c5.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Makoto\bc001_c9.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3F Model Port\Makoto\bc001_nx.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P3R\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\P4AU\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Persona Outfits\Kotone\Messiah\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Persona Outfits\Kotone\Orpheus Telos\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Persona Outfits\Kotone\Orpheus\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Persona Outfits\Makoto\Messiah\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Persona Outfits\Makoto\Orpheus Telos\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Persona Outfits\Makoto\Orpheus\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Phantom Thieves\Kotone\Joker\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Phantom Thieves\Kotone\Violet\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Phantom Thieves\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Q2\Kotone\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Q2\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Shujin\Kotone\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Summer Uniforms\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Velvet Room\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Yasogami High\Kotone\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Yasogami High\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Agent\Kotone\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Agent\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Featherman\Kotone\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Featherman\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Shujin\Makoto\bc001.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Velvet Room\Kotone\bc063.GMO
+C:\Users\airin\Downloads\Release\Mods\p3ppc.multipleweapons.costumes\Outfits\Christmas Outfits\Kotone\bc063.GMO
