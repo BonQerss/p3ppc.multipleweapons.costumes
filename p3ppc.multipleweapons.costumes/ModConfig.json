@@ -15,7 +15,12 @@
   "HasExports": false,
   "IsLibrary": false,
   "ReleaseMetadataFileName": "p3ppc.multipleweapons.costumes.ReleaseMetadata.json",
-  "PluginData": {},
+  "PluginData": {
+    "GameBanana": {
+      "ItemType": "Mod",
+      "ItemId": 714980
+    }
+  },
   "IsUniversalMod": false,
   "ModDependencies": [
     "P3PPC.MultipleWeapons",
@@ -27,7 +32,7 @@
   "SupportedAppId": [
     "p3p.exe"
   ],
-  "ProjectUrl": "",
+  "ProjectUrl": "https://gamebanana.com/mods/714980",
   "CreatorUrl": "",
   "IsSeparator": false
 }
